@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorty LLC | Storefront</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background-color: #f9fafb;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: #111827;
+            color: #ffffff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+        nav a {
+            color: #d1d5db;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 4rem 1.5rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #111827;
+        }
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: #4b5563;
+            font-size: 1.1rem;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #ffffff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.375rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Product Grid */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+        .section-title {
+            font-size: 1.75rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .product-card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-img {
+            width: 100%;
+            height: 200px;
+            background-color: #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        .product-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .product-desc {
+            color: #4b5563;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 1rem;
+        }
+        .price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #d1d5db;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="brand">Shorty LLC</div>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Quality Products by Shorty LLC</h1>
+        <p>Curated goods built for durability and everyday use. Browse our current catalog below.</p>
+        <a href="#products" class="btn">Shop Catalog</a>
+    </section>
+
+    <!-- Products -->
+    <main id="products" class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+            
+            <!-- Product 1 -->
+            <article class="product-card">
+                <div class="product-img">[Product 1 Image]</div>
+                <div class="product-info">
+                    <h3 class="product-title">Essential Item One</h3>
+                    <p class="product-desc">A concise description of your first product, highlighting key features and materials.</p>
+                    <div class="product-footer">
+                        <span class="price">$29.99</span>
+                        <!-- Replace # with your Stripe Payment Link, Gumroad link, or Shopify Buy Button -->
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card">
+                <div class="product-img">[Product 2 Image]</div>
+                <div class="product-info">
+                    <h3 class="product-title">Signature Item Two</h3>
+                    <p class="product-desc">A concise description of your second product, explaining why customers love it.</p>
+                    <div class="product-footer">
+                        <span class="price">$49.99</span>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product-card">
+                <div class="product-img">[Product 3 Image]</div>
+                <div class="product-info">
+                    <h3 class="product-title">Premium Bundle Three</h3>
+                    <p class="product-desc">A concise description of your third product or bundle offering maximum value.</p>
+                    <div
